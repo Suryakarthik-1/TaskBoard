@@ -231,8 +231,3 @@ Table: tasks
 | Team Size | Individual / Max 3 Members |
 
 ---
-
-## Author
-
-**Surya** — Roll No: XXXXXXXX  
-Department of CSE – Artificial Intelligence
